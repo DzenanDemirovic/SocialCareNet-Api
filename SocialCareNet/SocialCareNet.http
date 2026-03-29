@@ -1,0 +1,6 @@
+@SocialCareNet_HostAddress = http://localhost:5167
+
+GET {{SocialCareNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
